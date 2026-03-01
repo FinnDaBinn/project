@@ -1,0 +1,69 @@
+{
+    "transparency16": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true
+    },
+    "tile1": {
+        "data": "hwQQABAAAAAzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMzMw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile"
+    },
+    "tile3": {
+        "data": "hwQQABAAAADMu7u7y7y7y7zu7u677M6760Tk7rvs7rtLRETuu+zuy0tERO677O7LS0RE7rvs7stLRETuu8vuy0tERO7NvO7LS0RE7s287stLRETuu8vuy0tERO677O7LS0RE7rvs7stLRETuu+zuy+tE5O677O67vO7u7rvszrvMu7u7y7y7yw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile1"
+    },
+    "tile4": {
+        "data": "hwQQABAAAAAzIjIzMyIiMiJEJCIiQkQkRERERERERCREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREREJEREREREREQkQkREJCJCRDIjIiIyMyMiMw==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile2"
+    },
+    "tile5": {
+        "data": "hwQQABAAAADd3S0yMyIiM93dTSQiQkQiHRFBREREREQREUFERERERBERQUREREREERFBREREREQREUFERERERBERQUREREREERFBREREREQREUFERERERBERQUREREREERFBREREREQREUFERERERBERQUREREREHREhIiIiRETd3T0zMzMiIg==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile3"
+    },
+    "tile2": {
+        "data": "hwQQABAAAACqqszMzMzMzKqqqsy8zLzMqqqqqszMzMyqqqqqyrzMy6qqqqqqzMzMqqqqqqrKvMyqM6qqqqrMzDqho6qqqsrMOqE6qqqqyrw6qqM6qqqqzKozqqOjqqrMqqqqOqqqqsqqqqqqqqqqyqqqqqqqqqrKqqqqqqqqqsqqqqqqqqqqqg==",
+        "mimeType": "image/x-mkcd-f4",
+        "tilemapTile": true,
+        "displayName": "myTile0"
+    },
+    "level1": {
+        "id": "level1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMDAwMTAwMDA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwNzA3MDcwMjAyMDIwNDA0MDIwMjA2MDYwMjAyMDMwMjAyMDcwNzAyMTIwZDBkMGQwZDBkMGQwZDBkMGQwZTExMDIwNzA3MDIwYzBmMGYwZjBmMGYwZjBmMGYwZjBmMTAwNDA3MDcwNDBjMGYwZjBmMGYwZjBmMGYwZjBmMGYwYjAyMDcwNzAyMGMwZjBmMGYwZjBmMGYwZjBmMGYwZjBiMDIwNzA3MDMwYzBmMGYwZjBmMGYwZjBmMGYwZjBmMGIwNjA3MDcwMjBjMGYwZjBmMGYwZjBmMGYwZjBmMGYwYjA2MDcwNzAyMGMwZjBmMGYwZjBmMGYwZjBmMGYwZjBiMDYwNzA3MDMwYzBmMGYwZjBmMGYwZjBmMGYwZjBmMGIwNDA3MDcwMjBjMGYwZjBmMGYwZjBmMGYwZjBmMGYwYjAzMDcwNzA0MGMwZjBmMGYwZjBmMGYwZjBmMGYwZjBiMDIwNzA3MDIwYzBmMGYwZjBmMGYwZjBmMGYwZjBmMGIwNjA3MDcwNjA4MGEwYTBhMGEwYTBhMGEwYTBhMGEwOTAyMDcwNzA2MDIwMjA2MDMwMjAxMDEwNDAyMDIwNjAyMDUwNzA3MDcwNzA3MDcwNzAyMDEwMTAyMDcwNzA3MDcwNzA3MDAwMDAwMDAwMDAwMDAwMDIwMjIyMjIyMjIyMjIyMDIyMDAwMDAwMDAwMDAwMDAyMjAwMDAwMDAwMDAwMDAwMjIwMDAwMDAwMDAwMDAwMDIyMDAwMDAwMDAwMDAwMDAyMjAwMDAwMDAwMDAwMDAwMjIwMDAwMDAwMDAwMDAwMDIyMDAwMDAwMDAwMDAwMDAyMjAwMDAwMDAwMDAwMDAwMjIwMDAwMDAwMDAwMDAwMDIyMDAwMDAwMDAwMDAwMDAyMjAwMDAwMDAwMDAwMDAwMjIwMDAwMDAwMDAwMDAwMDIyMDIyMjIwMjIwMjIyMjAyMDAwMDAwMDIyMDAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.dungeon.stairNorth",
+            "sprites.dungeon.floorLight0",
+            "sprites.dungeon.floorLight1",
+            "sprites.dungeon.floorLightMoss",
+            "sprites.dungeon.floorLight3",
+            "sprites.dungeon.floorLight4",
+            "myTiles.tile1",
+            "sprites.dungeon.darkGroundSouthWest0",
+            "sprites.dungeon.darkGroundSouthEast0",
+            "sprites.dungeon.darkGroundSouth",
+            "sprites.dungeon.darkGroundEast",
+            "sprites.dungeon.darkGroundWest",
+            "sprites.dungeon.darkGroundNorth",
+            "myTiles.tile2",
+            "sprites.dungeon.darkGroundCenter",
+            "myTiles.tile4",
+            "myTiles.tile5",
+            "sprites.dungeon.darkGroundNorthWest0"
+        ],
+        "displayName": "level 1"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myTiles"
+    }
+}
